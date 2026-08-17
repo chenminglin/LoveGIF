@@ -1,3 +1,5 @@
+
+
 # LoveGIF
 
 <p align="center">
@@ -30,4 +32,4 @@ LoveGIF is a powerful tool for handling GIF animations, designed to provide user
 
 ## Issue Reporting
 
-If you encounter any issues while using LoveGIF, please feel free to submit an issue on GitHub, and we will address it as soon as possible.
+If you encounter any issues while using LoveGIF, please feel free to [submit an issue on GitHub](https://github.com/chenminglin/LoveGIF/issues), and we will address it as soon as possible.
